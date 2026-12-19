@@ -1,0 +1,541 @@
+{
+  "version": 1,
+  "updatedAt": 1797639591369,
+  "monsters": {
+    "abominable_yeti": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_yeti.webp",
+      "path": "monsters/wesnoth_monsters_yeti.webp",
+      "updatedAt": 1797639591369
+    },
+    "acolyte": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_mage-white.webp",
+      "path": "monsters/wesnoth_humans_mage-white.webp",
+      "updatedAt": 1797639591369
+    },
+    "adult_red_dragon": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_fire-dragon.webp",
+      "path": "monsters/wesnoth_monsters_fire-dragon.webp",
+      "updatedAt": 1797639591369
+    },
+    "ancient_red_dragon": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_fire-dragon.webp",
+      "path": "monsters/wesnoth_monsters_fire-dragon.webp",
+      "updatedAt": 1797639591369
+    },
+    "archmage": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_mage-arch.webp",
+      "path": "monsters/wesnoth_humans_mage-arch.webp",
+      "updatedAt": 1797639591369
+    },
+    "assassin": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_assassin.webp",
+      "path": "monsters/wesnoth_humans_assassin.webp",
+      "updatedAt": 1797639591369
+    },
+    "awakened_tree": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_woses_wose.webp",
+      "path": "monsters/wesnoth_woses_wose.webp",
+      "updatedAt": 1797639591369
+    },
+    "bandit": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_bandit.webp",
+      "path": "monsters/wesnoth_humans_bandit.webp",
+      "updatedAt": 1797639591369
+    },
+    "bandit_captain": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_outlaw.webp",
+      "path": "monsters/wesnoth_humans_outlaw.webp",
+      "updatedAt": 1797639591369
+    },
+    "bandit_marksman": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_huntsman.webp",
+      "path": "monsters/wesnoth_humans_huntsman.webp",
+      "updatedAt": 1797639591369
+    },
+    "bat": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_bat.webp",
+      "path": "monsters/wesnoth_monsters_bat.webp",
+      "updatedAt": 1797639591369
+    },
+    "black_bear": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_bear-alt.webp",
+      "path": "monsters/wesnoth_monsters_bear-alt.webp",
+      "updatedAt": 1797639591369
+    },
+    "blood_hawk": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_falcon-elder.webp",
+      "path": "monsters/wesnoth_monsters_falcon-elder.webp",
+      "updatedAt": 1797639591369
+    },
+    "boar": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_woodland_boar.webp",
+      "path": "monsters/wesnoth_monsters_woodland_boar.webp",
+      "updatedAt": 1797639591369
+    },
+    "brown_bear": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_bear.webp",
+      "path": "monsters/wesnoth_monsters_bear.webp",
+      "updatedAt": 1797639591369
+    },
+    "cat": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_jumpcat.webp",
+      "path": "monsters/wesnoth_monsters_jumpcat.webp",
+      "updatedAt": 1797639591369
+    },
+    "commoner": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_peasant.webp",
+      "path": "monsters/wesnoth_humans_peasant.webp",
+      "updatedAt": 1797639591369
+    },
+    "crocodile": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_crocodile.webp",
+      "path": "monsters/wesnoth_monsters_crocodile.webp",
+      "updatedAt": 1797639591369
+    },
+    "cult_fanatic": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_dark-adept_female.webp",
+      "path": "monsters/wesnoth_humans_dark-adept_female.webp",
+      "updatedAt": 1797639591369
+    },
+    "cult_high_priest": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_necromancer.webp",
+      "path": "monsters/wesnoth_humans_necromancer.webp",
+      "updatedAt": 1797639591369
+    },
+    "cultist": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_dark-adept.webp",
+      "path": "monsters/wesnoth_humans_dark-adept.webp",
+      "updatedAt": 1797639591369
+    },
+    "death_knight": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_death-knight.webp",
+      "path": "monsters/wesnoth_undead_death-knight.webp",
+      "updatedAt": 1797639591369
+    },
+    "dire_wolf": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_wolves_wolf-great.webp",
+      "path": "monsters/wesnoth_wolves_wolf-great.webp",
+      "updatedAt": 1797639591369
+    },
+    "djinni": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_jinn.webp",
+      "path": "monsters/wesnoth_monsters_jinn.webp",
+      "updatedAt": 1797639591369
+    },
+    "draft_horse": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_great-horse.webp",
+      "path": "monsters/wesnoth_monsters_great-horse.webp",
+      "updatedAt": 1797639591369
+    },
+    "druid": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_elves_druid.webp",
+      "path": "monsters/wesnoth_elves_druid.webp",
+      "updatedAt": 1797639591369
+    },
+    "dryad": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_elves_shyde.webp",
+      "path": "monsters/wesnoth_elves_shyde.webp",
+      "updatedAt": 1797639591369
+    },
+    "earth_elemental": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_giant-mudcrawler.webp",
+      "path": "monsters/wesnoth_monsters_giant-mudcrawler.webp",
+      "updatedAt": 1797639591369
+    },
+    "fire_elemental": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_fire_guardian.webp",
+      "path": "monsters/wesnoth_monsters_fire_guardian.webp",
+      "updatedAt": 1797639591369
+    },
+    "ghast": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_soulless.webp",
+      "path": "monsters/wesnoth_undead_soulless.webp",
+      "updatedAt": 1797639591369
+    },
+    "ghost": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_ghost.webp",
+      "path": "monsters/wesnoth_undead_ghost.webp",
+      "updatedAt": 1797639591369
+    },
+    "ghoul": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_ghoul.webp",
+      "path": "monsters/wesnoth_undead_ghoul.webp",
+      "updatedAt": 1797639591369
+    },
+    "giant_bat": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_bat-dread.webp",
+      "path": "monsters/wesnoth_monsters_bat-dread.webp",
+      "updatedAt": 1797639591369
+    },
+    "giant_boar": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_woodland_boar.webp",
+      "path": "monsters/wesnoth_monsters_woodland_boar.webp",
+      "updatedAt": 1797639591369
+    },
+    "giant_crocodile": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_crocodile.webp",
+      "path": "monsters/wesnoth_monsters_crocodile.webp",
+      "updatedAt": 1797639591369
+    },
+    "giant_fire_beetle": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_scarab.webp",
+      "path": "monsters/wesnoth_monsters_scarab.webp",
+      "updatedAt": 1797639591369
+    },
+    "giant_octopus": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_cuttlefish.webp",
+      "path": "monsters/wesnoth_monsters_cuttlefish.webp",
+      "updatedAt": 1797639591369
+    },
+    "giant_rat": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_giant-rat.webp",
+      "path": "monsters/wesnoth_monsters_giant-rat.webp",
+      "updatedAt": 1797639591369
+    },
+    "giant_rat_diseased": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_zombie-rat.webp",
+      "path": "monsters/wesnoth_undead_zombie-rat.webp",
+      "updatedAt": 1797639591369
+    },
+    "giant_scorpion": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_scorpion-elder.webp",
+      "path": "monsters/wesnoth_monsters_scorpion-elder.webp",
+      "updatedAt": 1797639591369
+    },
+    "giant_seahorse": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_seahorse.webp",
+      "path": "monsters/wesnoth_monsters_seahorse.webp",
+      "updatedAt": 1797639591369
+    },
+    "giant_spider": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_giant-spider.webp",
+      "path": "monsters/wesnoth_monsters_giant-spider.webp",
+      "updatedAt": 1797639591369
+    },
+    "giant_weasel": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_stoat.webp",
+      "path": "monsters/wesnoth_monsters_stoat.webp",
+      "updatedAt": 1797639591369
+    },
+    "giant_wolf_spider": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_jumping-spider.webp",
+      "path": "monsters/wesnoth_monsters_jumping-spider.webp",
+      "updatedAt": 1797639591369
+    },
+    "gladiator": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_master-at-arms.webp",
+      "path": "monsters/wesnoth_humans_master-at-arms.webp",
+      "updatedAt": 1797639591369
+    },
+    "goblin": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_goblins_spearman.webp",
+      "path": "monsters/wesnoth_goblins_spearman.webp",
+      "updatedAt": 1797639591369
+    },
+    "goblin_boss": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_goblins_rouser.webp",
+      "path": "monsters/wesnoth_goblins_rouser.webp",
+      "updatedAt": 1797639591369
+    },
+    "goblin_minion": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_goblins_impaler.webp",
+      "path": "monsters/wesnoth_goblins_impaler.webp",
+      "updatedAt": 1797639591369
+    },
+    "griffon": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_gryphon.webp",
+      "path": "monsters/wesnoth_monsters_gryphon.webp",
+      "updatedAt": 1797639591369
+    },
+    "guard": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_spearman.webp",
+      "path": "monsters/wesnoth_humans_spearman.webp",
+      "updatedAt": 1797639591369
+    },
+    "guard_captain": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_sergeant.webp",
+      "path": "monsters/wesnoth_humans_sergeant.webp",
+      "updatedAt": 1797639591369
+    },
+    "guardian_naga": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_nagas_naga-ringcaster.webp",
+      "path": "monsters/wesnoth_nagas_naga-ringcaster.webp",
+      "updatedAt": 1797639591369
+    },
+    "half_dragon": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_drakes_blademaster.webp",
+      "path": "monsters/wesnoth_drakes_blademaster.webp",
+      "updatedAt": 1797639591369
+    },
+    "hawk": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_falcon.webp",
+      "path": "monsters/wesnoth_monsters_falcon.webp",
+      "updatedAt": 1797639591369
+    },
+    "knight": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_knight.webp",
+      "path": "monsters/wesnoth_humans_knight.webp",
+      "updatedAt": 1797639591369
+    },
+    "kraken": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_kraken.webp",
+      "path": "monsters/wesnoth_monsters_kraken.webp",
+      "updatedAt": 1797639591369
+    },
+    "lich": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_lich.webp",
+      "path": "monsters/wesnoth_undead_lich.webp",
+      "updatedAt": 1797639591369
+    },
+    "lizardfolk": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_saurians_skirmisher.webp",
+      "path": "monsters/wesnoth_saurians_skirmisher.webp",
+      "updatedAt": 1797639591369
+    },
+    "mage": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_mage.webp",
+      "path": "monsters/wesnoth_humans_mage.webp",
+      "updatedAt": 1797639591369
+    },
+    "magmin": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_fire_wraith_a.webp",
+      "path": "monsters/wesnoth_monsters_fire_wraith_a.webp",
+      "updatedAt": 1797639591369
+    },
+    "merfolk": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_merfolk_fighter.webp",
+      "path": "monsters/wesnoth_merfolk_fighter.webp",
+      "updatedAt": 1797639591369
+    },
+    "nightmare": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_nightmare.webp",
+      "path": "monsters/wesnoth_monsters_nightmare.webp",
+      "updatedAt": 1797639591369
+    },
+    "noble": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_marshal.webp",
+      "path": "monsters/wesnoth_humans_marshal.webp",
+      "updatedAt": 1797639591369
+    },
+    "octopus": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_cuttlefish.webp",
+      "path": "monsters/wesnoth_monsters_cuttlefish.webp",
+      "updatedAt": 1797639591369
+    },
+    "ogre": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_ogre.webp",
+      "path": "monsters/wesnoth_monsters_ogre.webp",
+      "updatedAt": 1797639591369
+    },
+    "ogre_zombie": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_zombie-troll.webp",
+      "path": "monsters/wesnoth_undead_zombie-troll.webp",
+      "updatedAt": 1797639591369
+    },
+    "orc": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_orcs_grunt.webp",
+      "path": "monsters/wesnoth_orcs_grunt.webp",
+      "updatedAt": 1797639591369
+    },
+    "orc_eye_of_gruumsh": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_orcs_slayer.webp",
+      "path": "monsters/wesnoth_orcs_slayer.webp",
+      "updatedAt": 1797639591369
+    },
+    "orc_war_chief": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_orcs_warlord.webp",
+      "path": "monsters/wesnoth_orcs_warlord.webp",
+      "updatedAt": 1797639591369
+    },
+    "pony": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_white-horse.webp",
+      "path": "monsters/wesnoth_monsters_white-horse.webp",
+      "updatedAt": 1797639591369
+    },
+    "priest": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_mage-light.webp",
+      "path": "monsters/wesnoth_humans_mage-light.webp",
+      "updatedAt": 1797639591369
+    },
+    "quipper": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_caribe.webp",
+      "path": "monsters/wesnoth_monsters_caribe.webp",
+      "updatedAt": 1797639591369
+    },
+    "rat": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_giant-rat.webp",
+      "path": "monsters/wesnoth_monsters_giant-rat.webp",
+      "updatedAt": 1797639591369
+    },
+    "raven": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_raven.webp",
+      "path": "monsters/wesnoth_monsters_raven.webp",
+      "updatedAt": 1797639591369
+    },
+    "revenant": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_revenant.webp",
+      "path": "monsters/wesnoth_undead_revenant.webp",
+      "updatedAt": 1797639591369
+    },
+    "riding_horse": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_horse.webp",
+      "path": "monsters/wesnoth_monsters_horse.webp",
+      "updatedAt": 1797639591369
+    },
+    "roc": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_roc.webp",
+      "path": "monsters/wesnoth_monsters_roc.webp",
+      "updatedAt": 1797639591369
+    },
+    "scorpion": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_scorpion.webp",
+      "path": "monsters/wesnoth_monsters_scorpion.webp",
+      "updatedAt": 1797639591369
+    },
+    "scout": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_ranger.webp",
+      "path": "monsters/wesnoth_humans_ranger.webp",
+      "updatedAt": 1797639591369
+    },
+    "seahorse": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_seahorse.webp",
+      "path": "monsters/wesnoth_monsters_seahorse.webp",
+      "updatedAt": 1797639591369
+    },
+    "shadow": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_shadow.webp",
+      "path": "monsters/wesnoth_undead_shadow.webp",
+      "updatedAt": 1797639591369
+    },
+    "skeleton": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_skeleton.webp",
+      "path": "monsters/wesnoth_undead_skeleton.webp",
+      "updatedAt": 1797639591369
+    },
+    "specter": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_spectre.webp",
+      "path": "monsters/wesnoth_undead_spectre.webp",
+      "updatedAt": 1797639591369
+    },
+    "spider": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_jumping-spider.webp",
+      "path": "monsters/wesnoth_monsters_jumping-spider.webp",
+      "updatedAt": 1797639591369
+    },
+    "spirit_naga": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_nagas_naga-ophidian.webp",
+      "path": "monsters/wesnoth_nagas_naga-ophidian.webp",
+      "updatedAt": 1797639591369
+    },
+    "sprite": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_elves_sylph.webp",
+      "path": "monsters/wesnoth_elves_sylph.webp",
+      "updatedAt": 1797639591369
+    },
+    "spy": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_thief.webp",
+      "path": "monsters/wesnoth_humans_thief.webp",
+      "updatedAt": 1797639591369
+    },
+    "swarm_of_bats": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_bat-red.webp",
+      "path": "monsters/wesnoth_monsters_bat-red.webp",
+      "updatedAt": 1797639591369
+    },
+    "swarm_of_quippers": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_caribe-hunter.webp",
+      "path": "monsters/wesnoth_monsters_caribe-hunter.webp",
+      "updatedAt": 1797639591369
+    },
+    "thug": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_thug.webp",
+      "path": "monsters/wesnoth_humans_thug.webp",
+      "updatedAt": 1797639591369
+    },
+    "tough_boss": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_ruffian.webp",
+      "path": "monsters/wesnoth_humans_ruffian.webp",
+      "updatedAt": 1797639591369
+    },
+    "treant": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_woses_ancient-wose.webp",
+      "path": "monsters/wesnoth_woses_ancient-wose.webp",
+      "updatedAt": 1797639591369
+    },
+    "tribal_warrior": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_trapper.webp",
+      "path": "monsters/wesnoth_humans_trapper.webp",
+      "updatedAt": 1797639591369
+    },
+    "troll": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_trolls_troll-warrior.webp",
+      "path": "monsters/wesnoth_trolls_troll-warrior.webp",
+      "updatedAt": 1797639591369
+    },
+    "veteran": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_swordsman.webp",
+      "path": "monsters/wesnoth_humans_swordsman.webp",
+      "updatedAt": 1797639591369
+    },
+    "warhorse": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_black-stallion.webp",
+      "path": "monsters/wesnoth_monsters_black-stallion.webp",
+      "updatedAt": 1797639591369
+    },
+    "warhorse_skeleton": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_skeletal_rider.webp",
+      "path": "monsters/wesnoth_undead_skeletal_rider.webp",
+      "updatedAt": 1797639591369
+    },
+    "warrior_infantry": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_humans_pikeman.webp",
+      "path": "monsters/wesnoth_humans_pikeman.webp",
+      "updatedAt": 1797639591369
+    },
+    "weasel": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_stoat.webp",
+      "path": "monsters/wesnoth_monsters_stoat.webp",
+      "updatedAt": 1797639591369
+    },
+    "wight": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_draug.webp",
+      "path": "monsters/wesnoth_undead_draug.webp",
+      "updatedAt": 1797639591369
+    },
+    "wolf": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_wolves_wolf-dark.webp",
+      "path": "monsters/wesnoth_wolves_wolf-dark.webp",
+      "updatedAt": 1797639591369
+    },
+    "worg": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_wolves_wolf-red.webp",
+      "path": "monsters/wesnoth_wolves_wolf-red.webp",
+      "updatedAt": 1797639591369
+    },
+    "wraith": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_wraith.webp",
+      "path": "monsters/wesnoth_undead_wraith.webp",
+      "updatedAt": 1797639591369
+    },
+    "wyvern": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_wyvern.webp",
+      "path": "monsters/wesnoth_monsters_wyvern.webp",
+      "updatedAt": 1797639591369
+    },
+    "yeti": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_yeti.webp",
+      "path": "monsters/wesnoth_monsters_yeti.webp",
+      "updatedAt": 1797639591369
+    },
+    "young_red_dragon": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_monsters_fire-dragon.webp",
+      "path": "monsters/wesnoth_monsters_fire-dragon.webp",
+      "updatedAt": 1797639591369
+    },
+    "zombie": {
+      "url": "https://cdn.jsdelivr.net/gh/ShiveringBlood/dnd-mk3-bilder@main/monsters/wesnoth_undead_walking-corpse.webp",
+      "path": "monsters/wesnoth_undead_walking-corpse.webp",
+      "updatedAt": 1797639591369
+    }
+  }
+}
